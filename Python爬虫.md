@@ -3,5 +3,5 @@ URL管理器：管理已经爬取过的URL地址和等待爬取的URL地址，�
 网页下载器：通过传入的URL地址来下载网页，将网页转换成一个字符串。Urllib2
 网页解析器：将网页字符串解析，按照要求提取出需要的东西。
 应用程序：从网页中提取的有用的数据组成一个应用。
-
+![爬虫过程](http://www.runoob.com/wp-content/uploads/2018/07/20170427113109368.png)
 网页解析器有正则表达式（直观，将网页转成字符串通过模糊匹配的方式来提取有价值的信息，当文档比较复杂的时候，该方法提取数据的时候就会非常的困难）、html.parser（Python自带的）、beautifulsoup（第三方插件，可以使用Python自带的html.parser进行解析，也可以使用lxml进行解析，相对于其他几种来说要强大一些）、lxml（第三方插件，可以解析 xml 和 HTML），html.parser 和 beautifulsoup 以及 lxml 都是以 DOM 树的方式进行解析的。
