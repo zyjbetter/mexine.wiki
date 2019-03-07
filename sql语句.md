@@ -1,8 +1,25 @@
+## 创建用户
+creat user 'username@localhost' identified by 'root123';
+CREATE USER '用户'@'主机' IDENTIFIED BY '密码';
+这样创建的用户只有连接权限；
+企业里创建用户一般是授权一个内网网段登录，最常见的网段写法有两种。 
+方法1：172.16.1.%（%为通配符，匹配所有内容）。 
+方法2：172.16.1.0/255.255.255.0，但是不能使用72.16.1.0/24，是个小遗憾。 
+
+标准的建用户方法：
+
+create user 'web'@'172.16.1.%' identified by 'web123';  
+
+select user,host ,password from mysql.user;  
+grant 权限 on 权限范围 to 用户 identified by '密码'；
+grant select,drop,add,update,delete,creat  on clsn.* to 'root@localhost' identified by 'root123';  
+权限范围：*.*(全库);clsn.*(单库);clsn.t1(单表)
+## 操作数据库
 creat database maa_db;  
 drop database maa_db;  
 use maa_db;  
 show engine;   
-
+## 操作表
 1.alter table tb1 rename tb2;   
 2.alter table tb1 modify name varchar(25);   
 3.alter table tb1 change name name1 varchar(25) not null;   
@@ -39,3 +56,12 @@ ASCII（str）
 concat()
 concat_ws(sep,s1,s2,s3)
 insert()
+## 改表
+alter table student add column class int(20);
+alter table student drop column id;
+alter table student add column id int(10) not null primary key auto_increment;
+alter table student rename students;
+desc students;
+alter table students add column age int(10);
+alter table students change column name stu_name varchar(15);
+alter table students modify class char(10);
