@@ -19,7 +19,9 @@ enum set
 / %(余数)   
 逻辑：&&  || xor  
 按位：& | ^ <<  >> ~  
-数学函数  
+数学函数 
+sqrt()
+truncate(x,y)反回x截断成y位小数的结果，不考虑四舍五入 
 abs()
 exp()
 floor()
@@ -30,4 +32,10 @@ round(a,b)保留b位小数
 avg()
 count()
 max() min()
-
+group_concat()
+sum()
+字符串函数
+ASCII（str）
+concat()
+concat_ws(sep,s1,s2,s3)
+insert()
