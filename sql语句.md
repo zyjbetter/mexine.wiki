@@ -56,7 +56,7 @@ ASCII（str）
 concat()
 concat_ws(sep,s1,s2,s3)
 insert()
-## 改表
+## 改表DDL
 alter table student add column class int(20);
 alter table student drop column id;
 alter table student add column id int(10) not null primary key auto_increment;
@@ -65,3 +65,5 @@ desc students;
 alter table students add column age int(10);
 alter table students change column name stu_name varchar(15);
 alter table students modify class char(10);
+## DML
+insert into 
